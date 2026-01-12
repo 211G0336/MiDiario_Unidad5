@@ -1,0 +1,717 @@
+﻿/*html{
+    height:100%
+}
+
+
+body{
+    height:100%;
+    background: repeating-radial-gradient(#0b0d43,#2c2e6b);
+}
+.notas{
+margin-top:30px;
+   justify-items:center;*/
+   /*background:#f4f1b2;*/
+   /*padding:10px;
+   
+}
+.notaHeader {
+    display: flex;
+    justify-content: space-between;
+    align-content: space-between;
+
+
+}
+.notaList:first-of-type{
+    margin-top:0;
+}
+.notaList:first-of-type:hover {
+    margin-top: -20px;
+}
+
+.notaList:last-of-type{
+    height:100px;
+    border-radius:8px;
+}
+
+.notaList:last-of-type:hover {
+    height: 120px;
+    margin-top: -30px;
+}
+
+
+.notaList:hover{
+    height:40px;
+    margin-top:-30px;
+  
+}
+
+p {
+    max-width: 100%;
+    white-space: normal;*/ /* 🔑 permite salto de línea */
+    /*overflow-wrap: break-word;*/ /* rompe palabras largas */
+    /*word-break: break-word;
+}
+
+
+.notaList {
+    transition:all .3s;
+    overflow:hidden;
+    margin-top:-10px;
+    height:20px;
+    width: 90%;
+    max-width: 520px;*/
+    /*min-height: 380px;*/
+    /*background: linear-gradient(#e4e4e4 1px, transparent 1px), #fff;
+    background-size: 100% 28px, 40px 100%, auto;
+    background-position: 0 55px, 30px 0, 0 0;
+    padding: 10px 30px 30px 70px;
+    border-radius: 8px 8px 0px 0px;
+    box-shadow: 10px 0px 30px rgba(0,0,0,0.5);
+    position: relative;
+    font-family: "Segoe Script", "Comic Sans MS", cursive;
+}
+
+
+.nota {
+    transition: all .3s;
+    overflow: hidden;
+    margin-top: -10px;
+    margin : 20px;
+    width: 90%;
+    max-width: 520px;
+    min-height: 380px;
+    background: linear-gradient(#e4e4e4 1px, transparent 1px), #fff;
+    background-size: 100% 28px, 40px 100%, auto;
+    background-position: 0 55px, 30px 0, 0 0;
+    padding: 10px 30px 30px 70px;
+    border-radius: 8px;
+    box-shadow: 10px 0px 30px rgba(0,0,0,0.5);
+    position: relative;
+    font-family: "Segoe Script", "Comic Sans MS", cursive;
+}
+
+.notaList .options a {
+    opacity: 0.1;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.notaList:hover a{
+    opacity:1;
+}
+
+
+img{
+    width:100%;
+}
+
+
+.modal{
+    background:rgba(0,0,0,0.1);
+    position:absolute;
+    top:0px;
+    left:0px;
+    height:100%;
+    width:100%;
+    backdrop-filter: blur(10px);
+    justify-items:center;
+    align-content:center;
+}
+
+form {
+    transition: all .3s;
+    overflow: hidden;
+    margin-top: -10px;
+    width: 90%;
+    max-width: 520px;
+    min-height: 380px;
+    background: linear-gradient(#e4e4e4 1px, transparent 1px), #fff;
+    background-size: 100% 28px, 40px 100%, auto;
+    background-position: 0 55px, 30px 0, 0 0;
+    padding: 10px 30px 30px 70px;
+    border-radius: 8px;
+    box-shadow: 10px 0px 30px rgba(0,0,0,0.5);
+    position: relative;
+    font-family: "Segoe Script", "Comic Sans MS", cursive;
+}
+    form input {
+        border: none;
+        background: rgba(0,0,0,0.1);
+    }
+
+    textarea{
+        background:transparent;
+        border:none;
+        width:100%;
+        height:300px;
+        resize:none;
+    }
+        textarea:focus {
+            border: none;
+            outline: none;
+            background: rgba(0,0,0,0.1);
+        }*/
+
+/* ======================================
+   RESET & BASE
+====================================== */
+/** {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #f4f6f9, #eaeef5);
+    color: #333;
+    min-height: 100vh;
+}*/
+
+/* ======================================
+   LINKS & BUTTONS
+====================================== */
+/*a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    background: none;
+}
+
+.btn {
+    background: #4f46e5;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    width: 100%;
+}*/
+
+/* ======================================
+   LOGIN / REGISTER
+====================================== */
+/*.login-container {
+    max-width: 380px;
+    margin: 80px auto;
+    background: white;
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0,0,0,.12);
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+    .logo h1 {
+        font-size: 30px;
+    }
+
+    .logo p {
+        font-size: 14px;
+        color: #666;
+    }
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+    .form-group label {
+        font-size: 14px;
+        margin-bottom: 5px;
+        display: block;
+    }
+
+.form-control {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+    .form-control:focus {
+        outline: none;
+        border-color: #4f46e5;
+    }
+
+.links {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 13px;
+}
+
+    .links a {
+        color: #4f46e5;
+    }*/
+
+/* ======================================
+   ADD BUTTON
+====================================== */
+/*.add-link {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    background: #4f46e5;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    color: white;
+    font-size: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 12px 28px rgba(0,0,0,.25);
+}*/
+
+/* ======================================
+   NOTES LIST
+====================================== */
+/*.notas {
+    max-width: 820px;
+    margin: 40px auto;
+    padding: 10px;
+}
+
+.notaList {
+    background: white;
+    padding: 18px;
+    border-radius: 16px;
+    margin-bottom: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+    .notaList:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 30px rgba(0,0,0,.12);
+    }
+
+.notaHeader {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+    .notaHeader label {
+        font-weight: 700;
+        font-size: 16px;
+        flex: 1;
+    }
+
+.date {
+    font-size: 12px;
+    color: #777;
+}*/
+
+/* 🔹 RESUMEN DE CONTENIDO */
+/*.notaList p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #444;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}*/
+
+/* ======================================
+   OPTIONS ICONS
+====================================== */
+/*.options a {
+    margin-left: 8px;
+    font-size: 18px;
+    opacity: .8;
+}
+
+    .options a:hover {
+        opacity: 1;
+    }*/
+
+/* ======================================
+   MODAL BASE
+====================================== */
+/*.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}*/
+
+    /* ======================================
+   VIEW NOTE MODAL
+====================================== */
+    /*.modal .nota {
+        background: white;
+        width: 92%;
+        max-width: 720px;*/
+        /* 🔥 CLAVE PARA VER TODO */
+        /*max-height: 90vh;
+        overflow-y: auto;
+        padding: 25px;
+        border-radius: 18px;
+        box-shadow: 0 25px 60px rgba(0,0,0,.3);
+        animation: fadeUp .2s ease;
+    }*/
+
+    /* HEADER FIJO */
+    /*.modal .notaHeader {
+        position: sticky;
+        top: 0;
+        background: white;
+        z-index: 10;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 12px;
+        margin-bottom: 15px;
+    }*/
+
+    /* CONTENIDO COMPLETO */
+    /*.modal .nota p {
+        font-size: 15px;
+        line-height: 1.7;
+        white-space: pre-wrap;
+        word-break: break-word;
+        margin-bottom: 20px;
+    }*/
+
+    /* ======================================
+   IMAGES
+====================================== */
+    /*.modal .nota img {
+        width: 100%;
+        border-radius: 14px;
+        margin-bottom: 10px;
+    }*/
+
+    /* ======================================
+   FORMS IN MODAL
+====================================== */
+    /*.modal form {
+        background: white;
+        width: 92%;
+        max-width: 600px;
+        padding: 25px;
+        border-radius: 18px;
+        box-shadow: 0 25px 60px rgba(0,0,0,.3);
+    }
+
+textarea.form-control {
+    min-height: 140px;
+    resize: vertical;
+}*/
+
+/* ======================================
+   MODAL ACTIONS
+====================================== */
+/*.modal-actions {
+    display: flex;
+    gap: 10px;
+}
+
+    .modal-actions button {
+        background: #4f46e5;
+        color: white;
+        padding: 8px 14px;
+        border-radius: 10px;
+    }
+
+    .modal-actions a {
+        background: #e5e7eb;
+        padding: 8px 14px;
+        border-radius: 10px;
+    }*/
+
+/* ======================================
+   ANIMATION
+====================================== */
+/*@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}*/
+
+/* ======================================
+   RESPONSIVE
+====================================== */
+/*@media (max-width: 600px) {
+    .notaHeader {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}*/
+
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    font-family: "Segoe Script", "Comic Sans MS", cursive;
+}
+
+/* =========================
+   FONDO
+========================= */
+body {
+    background: repeating-radial-gradient(#0b0d43, #2c2e6b);
+    color: #333;
+}
+
+/* =========================
+   LISTADO DE NOTAS
+========================= */
+.notas {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* =========================
+   NOTA MINI (LISTA)
+========================= */
+.notaList {
+    width: 90%;
+    max-width: 520px;
+    height: 28px;
+    overflow: hidden;
+    background: linear-gradient(#e4e4e4 1px, transparent 1px), #fff;
+    background-size: 100% 28px, 40px 100%;
+    background-position: 0 55px, 30px 0;
+    padding: 10px 30px 10px 70px;
+    border-radius: 8px 8px 0 0;
+    box-shadow: 8px 0 25px rgba(0,0,0,0.4);
+    transition: all .3s ease;
+    cursor: pointer;
+}
+
+    .notaList:hover {
+        height: 90px;
+        margin-top: -15px;
+    }
+
+/* =========================
+   HEADER DE NOTA
+========================= */
+.notaHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+    .notaHeader label {
+        font-weight: bold;
+        font-size: 1rem;
+    }
+
+.date {
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+/* =========================
+   TEXTO
+========================= */
+p {
+    margin-top: 10px;
+    white-space: normal;
+    overflow-wrap: break-word;
+    line-height: 1.4;
+}
+
+/* =========================
+   OPCIONES (ICONOS)
+========================= */
+.options a {
+    text-decoration: none;
+    margin-left: 6px;
+    font-size: 1.1rem;
+    opacity: 0.2;
+    transition: all .3s;
+}
+
+.notaList:hover .options a,
+.nota:hover .options a {
+    opacity: 1;
+}
+
+.options a:hover {
+    transform: scale(1.2);
+}
+
+/* =========================
+   NOTA COMPLETA (MODAL)
+========================= */
+.nota {
+    width: 90%;
+    max-width: 520px;
+    min-height: 380px;
+    background: linear-gradient(#e4e4e4 1px, transparent 1px), #fff;
+    background-size: 100% 28px, 40px 100%;
+    background-position: 0 55px, 30px 0;
+    padding: 10px 30px 30px 70px;
+    border-radius: 8px;
+    box-shadow: 10px 0 30px rgba(0,0,0,0.5);
+    animation: scaleIn .25s ease;
+}
+
+/* =========================
+   IMÁGENES
+========================= */
+img {
+    width: 100%;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+/* =========================
+   GRID DE IMÁGENES (EDITAR)
+========================= */
+.imagenes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.img-box {
+    position: relative;
+    font-size: 0.8rem;
+}
+
+    .img-box img {
+        width: 100%;
+        border-radius: 6px;
+    }
+
+    .img-box input {
+        margin-top: 5px;
+    }
+
+/* =========================
+   MODAL
+========================= */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+/* =========================
+   FORMULARIOS
+========================= */
+form {
+    width: 90%;
+    max-width: 520px;
+    min-height: 380px;
+    background: linear-gradient(#e4e4e4 1px, transparent 1px), #fff;
+    background-size: 100% 28px, 40px 100%;
+    background-position: 0 55px, 30px 0;
+    padding: 10px 30px 30px 70px;
+    border-radius: 8px;
+    box-shadow: 10px 0 30px rgba(0,0,0,0.5);
+    animation: scaleIn .25s ease;
+}
+
+    form input,
+    textarea {
+        width: 100%;
+        border: none;
+        background: rgba(0,0,0,0.08);
+        padding: 6px;
+        margin-top: 8px;
+    }
+
+textarea {
+    height: 280px;
+    resize: none;
+}
+
+    input:focus,
+    textarea:focus {
+        outline: none;
+        background: rgba(0,0,0,0.15);
+    }
+
+/* =========================
+   BOTONES MODAL
+========================= */
+.modal-actions {
+    display: flex;
+    gap: 10px;
+}
+
+    .modal-actions button,
+    .modal-actions a {
+        border: none;
+        background: none;
+        cursor: pointer;
+        font-size: 1.2rem;
+        text-decoration: none;
+    }
+
+/* =========================
+   BOTÓN AGREGAR
+========================= */
+.add-link {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #ffce00;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    text-decoration: none;
+    color: #000;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    transition: transform .3s;
+}
+
+    .add-link:hover {
+        transform: scale(1.15);
+    }
+
+/* =========================
+   ANIMACIONES
+========================= */
+@keyframes scaleIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

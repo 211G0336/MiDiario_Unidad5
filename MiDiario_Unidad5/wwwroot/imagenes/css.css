@@ -1,0 +1,89 @@
+﻿.notas {
+    margin-top: 30px;
+    justify-items: center;
+    padding: 10px;
+}
+
+.notaHeader {
+    display: flex;
+    justify-content: space-between;
+    align-content: space-between;
+}
+
+.notaList:first-of-type {
+    margin-top: 0;
+}
+
+    .notaList:first-of-type:hover {
+        margin-top: -20px;
+    }
+
+.notaList:last-of-type {
+    height: 100px;
+    border-radius: 8px;
+}
+
+    .notaList:last-of-type:hover {
+        height: 120px;
+        margin-top: -30px;
+    }
+
+
+.notaList:hover {
+    height: 40px;
+    margin-top: -30px;
+}
+
+p {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+
+.notaList {
+    transition: all .3s;
+    overflow: hidden;
+    margin-top: -10px;
+    height: 20px;
+    width: 90%;
+    max-width: 520px;
+    /*min-height: 380px;*/
+    background: linear-gradient(#e4e4e4 1px, transparent 1px), #fff;
+    background-size: 100% 28px, 40px 100%, auto;
+    background-position: 0 55px, 30px 0, 0 0;
+    padding: 10px 30px 30px 70px;
+    border-radius: 8px 8px 0px 0px;
+    box-shadow: 10px 0px 30px rgba(0,0,0,0.5);
+    position: relative;
+    font-family: "Segoe Script", "Comic Sans MS", cursive;
+}
+
+
+.nota {
+    transition: all .3s;
+    overflow: hidden;
+    margin-top: -10px;
+    margin: 20px;
+    width: 90%;
+    max-width: 520px;
+    background: linear-gradient(#e4e4e4 1px, transparent 1px), #fff;
+    background-size: 100% 28px, 40px 100%, auto;
+    background-position: 0 55px, 30px 0, 0 0;
+    padding: 10px 30px 30px 70px;
+    border-radius: 8px;
+    box-shadow: 10px 0px 30px rgba(0,0,0,0.5);
+    position: relative;
+    font-family: "Segoe Script", "Comic Sans MS", cursive;
+}
+
+.notaList .options a {
+    opacity: 0.1;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.notaList:hover a {
+    opacity: 1;
+}
